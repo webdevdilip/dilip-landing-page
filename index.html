@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dilip Web Dev</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Blur Background Section */
+.section{
+    position:relative;
+    padding:120px 20px;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.section::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:url("Dilipwebdev.jpg") center/cover no-repeat;
+    filter:blur(8px);
+    z-index:-2;
+}
+
+.section::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    z-index:-1;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 60px;
+    background:#051423;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li{
+    cursor:pointer;
+}
+
+/* 3D Card Effect */
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:40px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.5);
+    transform:perspective(1000px) rotateX(5deg);
+    transition:0.4s;
+    max-width:800px;
+}
+
+.card:hover{
+    transform:perspective(1000px) rotateX(0deg) scale(1.05);
+}
+
+/* Button */
+.btn{
+    margin-top:25px;
+    padding:12px 30px;
+    background:#00e676;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+/* Different Section Colors */
+.hero{
+    background:linear-gradient(135deg,#071c2f,#003c3c);
+}
+
+.services{
+    background:linear-gradient(135deg,#1b0030,#3a0066);
+}
+
+.portfolio{
+    background:linear-gradient(135deg,#002b36,#004d40);
+}
+
+.contact{
+    background:linear-gradient(135deg,#2b0000,#660000);
+}
+
+h1{
+    font-size:45px;
+}
+
+h2{
+    margin-bottom:20px;
+    font-size:36px;
+}
+
+p{
+    margin-top:15px;
+    font-size:18px;
+    line-height:1.7;
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <h2>Dilip Web Dev</h2>
+    <ul>
+        <li>About</li>
+        <li>Services</li>
+        <li>Portfolio</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="section hero">
+    <div class="card">
+        <h1>I am a <span style="color:#00e676;">Full Stack Developer</span></h1>
+        <p>
+            I craft powerful, scalable and high-performance web applications 
+            that help businesses grow digitally. With expertise in both frontend 
+            and backend development, I transform ideas into real-world digital solutions.
+        
+<a href="https://dilipwebdevofficial.blogspot.com/#contact" target="_blank" class="btn">
+    Hire Me
+</a>
+
+</section>
+
+<!-- SERVICES -->
+<section class="section services">
+    <div class="card">
+        <h2>My Premium Services</h2>
+        <p>
+            I design and develop professional Business Websites, 
+            high-converting E-commerce platforms, modern Landing Pages, 
+            and fully customized Web Applications tailored to your business goals. 
+            Every project is optimized for speed, security and user experience.
+        </p>
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="section portfolio">
+    <div class="card">
+        <h2>My Portfolio</h2>
+        <p>
+            I have successfully delivered projects for startups, entrepreneurs 
+            and growing brands worldwide. Each project reflects creativity, 
+            performance optimization and clean modern UI/UX design.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact">
+    <div class="card">
+        <h2>Let’s Work Together</h2>
+        <p>
+            Ready to build something extraordinary? 
+            Let’s collaborate to turn your vision into a powerful online presence. 
+            Contact me today and take your business to the next level.
+        </p>
+        <button class="btn">Contact Now</button>
+    </div>
+</section>
+
+</body>
+</html>
